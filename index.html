@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Уездный город – кофейня в Великом Устюге</title>
+<meta name="description" content="Кофейня в центре Великого Устюга: кофе, десерты и уютный зал в стиле старинного уездного города. Красная улица, 112Б. +7 (81738) 2-40-25.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Кофейня «Уездный город»">
+<meta property="og:title" content="Кофейня «Уездный город» в Великом Устюге">
+<meta property="og:description" content="Кофе, который хвалят гости, десерты и зал с антиквариатом.">
+<meta property="og:image" content="./assets/hero.jpg">
+<meta name="theme-color" content="#f5efe6">
+<link rel="preload" as="image" href="assets/hero.jpg" media="(min-width: 861px)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%232a2019%27/%3E%3Cpath d=%27M9 12H21V19A6 6 0 0 1 9 19z%27 fill=%27%23f5efe6%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vibe.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Уездный город","servesCuisine":["Русская","Кофейня"],"telephone":"+78173824025","priceRange":"80–120 ₽ капучино","address":{"@type":"PostalAddress","streetAddress":"Красная улица, 112Б","addressLocality":"Великий Устюг","addressRegion":"Вологодская область","addressCountry":"RU"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday","Sunday"],"opens":"09:00","closes":"21:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"248"},"sameAs":["https://vk.ru/coffevu"]}
+</script>
+<style>
+  /* ---- тема «Старый город»: тёплое дерево, кофе и кремовая бумага ---- */
+  .v-page {
+    --v-canvas: #f5efe6; --v-surface: #ffffff;
+    --v-ink: #2a2019; --v-ink-soft: #6b5a4c;
+    --v-accent: #b8743a; --v-accent-ink: #1f140c;
+    --on-photo: #f6efe4; --on-photo-soft: #e2d6c6;
+    --v-shadow-color: 60 40 25;
+    --v-font-display: "Tenor Sans", "Georgia", serif;
+    --v-font-text: "Golos Text", "Segoe UI", system-ui, sans-serif;
+    --v-display-weight: 400;
+    --v-track-tight: -0.012em;
+    --v-radius: 4px;
+    --v-section: clamp(4.5rem, 10vw, 9rem);
+  }
+  html, body { margin: 0; background: #f5efe6; }
+  html { scroll-padding-top: 5rem; }
+  .v-page { line-height: 1.62; letter-spacing: .005em; }
+  .v-page .v-display { line-height: 1.04; }
+  .v-page .v-display--xl { font-size: clamp(2.7rem, 1.4rem + 4.6vw, 6.2rem); line-height: .98; }
+  .v-page h3 { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-xl); line-height: 1.1; }
+  .v-page p { text-wrap: pretty; }
+  .soft { color: var(--v-ink-soft); }
+  .slot { background: color-mix(in oklab, var(--v-accent) 22%, transparent); border-radius: 3px; padding: 0 .25em; }
+  .v-page a.link { color: var(--v-ink); text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--v-accent) 70%, transparent); text-underline-offset: .22em; }
+  .who { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+
+  /* ---- шапка ---- */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; gap: var(--v-5); padding: .8rem var(--v-gutter); transition: background-color .3s var(--v-ease-out), box-shadow .3s var(--v-ease-out); }
+  .bar:not(.is-scrolled) { --v-ink: var(--on-photo); --v-ink-soft: var(--on-photo-soft); color: var(--v-ink); }
+  .bar.is-scrolled { background: rgb(245 239 230 / .92); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--v-hair); }
+  .bar__brand { font-family: var(--v-font-display); font-size: 1.2rem; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: inherit; }
+  .bar nav { display: flex; gap: var(--v-5); margin-left: auto; font-size: var(--v-t-sm); }
+  .bar nav a { text-decoration: none; color: var(--v-ink-soft); white-space: nowrap; }
+  .bar .v-btn { padding: .7em 1.2em; }
+  @media (max-width: 960px) { .bar nav { display: none; } .bar .v-btn { margin-left: auto; } }
+  @media (max-width: 480px) { .bar { padding-inline: 1rem; } .bar .v-btn { padding: .65em 1em; font-size: .8rem; } }
+
+  /* ---- 1 · первый экран ---- */
+  #top { --v-ink: var(--on-photo); --v-ink-soft: var(--on-photo-soft); color: var(--v-ink); }
+  .hero__back { inset: -6% 0; }
+  .hero__back img, .hero__back picture { width: 100%; height: 100%; }
+  .hero__back img { object-fit: cover; object-position: 50% 60%; }
+  .hero__shade { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    background: linear-gradient(90deg, rgb(28 18 10 / .82) 0%, rgb(28 18 10 / .55) 36%, transparent 64%), linear-gradient(to top, rgb(28 18 10 / .7), transparent 38%); }
+  .hero__copy { max-width: min(44rem, 88vw); }
+  .hero__copy .v-lede { margin-top: var(--v-5); max-width: 32ch; color: #efe4d4; }
+  .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-5); margin-top: var(--v-6); }
+  .hero__when { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .hero__when b { font-weight: 500; color: var(--v-ink); }
+  @media (max-width: 860px) { .hero__shade { background: linear-gradient(to top, rgb(28 18 10 / .92) 0%, rgb(28 18 10 / .62) 40%, transparent 72%); } }
+
+  /* ---- 2 · сейчас и часы ---- */
+  .today { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+  .today__ph { position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: var(--v-radius); box-shadow: var(--v-e2); }
+  .today__ph img { width: 100%; height: 100%; object-fit: cover; }
+  .today__ph figcaption { position: absolute; left: 1rem; bottom: .9rem; font-size: var(--v-t-xs); color: #f6efe4; text-shadow: 0 1px 8px rgb(0 0 0 / .6); }
+  .today__time { font-family: var(--v-font-display); font-size: clamp(2.6rem, 1.6rem + 4vw, 5.5rem); line-height: 1; margin-top: var(--v-3); }
+  .today__note { margin-top: var(--v-5); max-width: 40ch; font-size: var(--v-t-lg); line-height: 1.45; }
+  .status { display: inline-flex; align-items: center; gap: .55rem; margin-top: var(--v-7); font-size: var(--v-t-sm); }
+  .status i { width: .55rem; height: .55rem; border-radius: 50%; background: #3f9a5c; box-shadow: 0 0 0 4px rgb(63 154 92 / .16); }
+  .status.is-closed i { background: var(--v-ink-soft); box-shadow: 0 0 0 4px rgb(107 90 76 / .14); }
+  .hours { margin-top: var(--v-4); display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-top: 1px solid var(--v-hair); font-size: var(--v-t-xs); }
+  .hours li { padding: .7rem .2rem 0; color: var(--v-ink-soft); }
+  .hours li b { display: block; font-weight: 500; color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .hours li.is-today { color: var(--v-ink); box-shadow: inset 0 2px 0 var(--v-accent); }
+  .hours li.is-today b { color: var(--v-ink); }
+  .tip { margin-top: var(--v-6); padding-top: var(--v-5); border-top: 1px solid var(--v-hair); max-width: 44ch; }
+  .tip p { font-family: var(--v-font-display); font-size: var(--v-t-lg); line-height: 1.35; }
+  .tip p.who { margin-top: var(--v-2); font-family: var(--v-font-text); font-size: var(--v-t-sm); }
+  @media (max-width: 860px) { .today { grid-template-columns: 1fr; } .today__ph { width: min(100%, calc(72svh * .75)); } .hours { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: .4rem; } }
+
+  /* ---- 3 · за чем сюда едут ---- */
+  .dish { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+  .dish + .dish { margin-top: clamp(4rem, 8vw, 7rem); }
+  .dish--flip .dish__ph { order: 2; }
+  .dish__ph { border-radius: var(--v-radius); overflow: hidden; aspect-ratio: 4 / 5; box-shadow: var(--v-e2); }
+  .dish__ph img { width: 100%; height: 100%; object-fit: cover; }
+  .dish blockquote { margin: var(--v-5) 0 0; padding-left: 1rem; border-left: 1px solid var(--v-accent); }
+  .dish blockquote p { font-family: var(--v-font-display); font-size: var(--v-t-lg); line-height: 1.35; margin: 0; }
+  .dish blockquote .who { margin-top: var(--v-2); }
+  @media (max-width: 860px) { .dish { grid-template-columns: 1fr; } .dish--flip .dish__ph { order: -1; } .dish__ph { aspect-ratio: 4 / 3; } }
+
+  /* ---- 4 · меню списком ---- */
+  .menu-list__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: var(--v-7) clamp(1.5rem, 4vw, 3.5rem); margin-top: var(--v-6); }
+  .page { padding-top: var(--v-5); border-top: 1px solid var(--v-hair-strong); }
+  .page h3 { font-size: var(--v-t-lg); margin-bottom: var(--v-4); }
+  .page li { padding: .8rem 0; border-top: 1px solid var(--v-hair); }
+  .page li:first-child { border-top: 0; padding-top: 0; }
+  .line { display: flex; align-items: baseline; gap: .6rem; }
+  .line span { font-weight: 500; }
+  .line::after { content: ""; order: 1; flex: 1; border-bottom: 1px dotted var(--v-hair-strong); transform: translateY(-.25em); }
+  .line em { order: 2; font-style: normal; font-size: var(--v-t-xs); color: var(--v-ink-soft); white-space: nowrap; }
+  .page li p { font-size: var(--v-t-sm); color: var(--v-ink-soft); margin-top: .25rem; }
+
+  /* ---- 5 · отзывы ---- */
+  .rev__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--v-5); }
+  .rating { display: flex; align-items: center; gap: var(--v-4); }
+  .rating b { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-3xl); line-height: 1; }
+  .stars { color: var(--v-accent); letter-spacing: .12em; font-size: 1.05rem; }
+  .rev__big { margin-top: var(--v-8); max-width: 26ch; font-family: var(--v-font-display); font-size: var(--v-t-2xl); line-height: 1.15; }
+  .rev__big + .who { margin-top: var(--v-4); }
+  .rev__list { margin-top: var(--v-8); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--v-7) clamp(2rem, 6vw, 6rem); }
+  .rev__list li { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
+  .rev__list li:nth-child(even) { transform: translateY(2.5rem); }
+  .rev__list .who { margin-top: var(--v-3); }
+  .rev__more { margin-top: calc(var(--v-8) + 2.5rem); }
+  @media (max-width: 760px) { .rev__big { font-size: var(--v-t-xl); } .rev__list { grid-template-columns: 1fr; gap: var(--v-6); } .rev__list li:nth-child(even) { transform: none; } }
+
+  /* ---- 6 · галерея с карточки ---- */
+  .gallery__grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: clamp(4.5rem, 7vw, 7rem); gap: var(--v-3); margin-top: var(--v-6); }
+  .v-page .gal { position: relative; display: block; padding: 0; overflow: hidden; border-radius: var(--v-radius); background: var(--v-surface); cursor: zoom-in; border: 0; }
+  .gal img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s var(--v-ease-out); }
+  @media (hover: hover) and (pointer: fine) { .gal:hover img { transform: scale(1.03); } }
+  .gal--wide { grid-column: span 4; grid-row: span 3; }
+  .gal--tall { grid-column: span 2; grid-row: span 3; }
+  .gal--pano { grid-column: span 6; grid-row: span 3; }
+  @media (max-width: 760px) { .gallery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 7.5rem; } .gal--wide, .gal--pano { grid-column: span 2; grid-row: span 2; } .gal--tall { grid-column: span 1; grid-row: span 3; } }
+  .lb { padding: 0; border: 0; background: transparent; max-width: 94vw; max-height: 92svh; overflow: visible; }
+  .lb::backdrop { background: rgb(20 13 8 / .9); }
+  .lb img { display: block; max-width: 94vw; max-height: 86svh; width: auto; height: auto; border-radius: var(--v-radius); }
+  .lb__close { display: block; margin: .8rem auto 0; padding: .55em 1.2em; border-radius: 999px; color: #f6efe4; font: inherit; font-size: .9rem; background: transparent; border: 1px solid rgb(246 239 228 / .4); cursor: pointer; }
+
+  /* ---- 7 · праздники и компании ---- */
+  .fest { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+  .fest__ph { position: relative; padding-bottom: 14%; }
+  .fest__ph .a { border-radius: var(--v-radius); overflow: hidden; aspect-ratio: 4 / 3; box-shadow: var(--v-e2); }
+  .fest__ph .b { position: absolute; right: -6%; bottom: 0; width: 46%; aspect-ratio: 3 / 4; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); outline: 6px solid var(--v-canvas); }
+  .fest__ph img { width: 100%; height: 100%; object-fit: cover; }
+  .facts { margin-top: var(--v-6); }
+  .facts li { display: grid; grid-template-columns: 8.5rem 1fr; gap: var(--v-4); padding: .85rem 0; border-top: 1px solid var(--v-hair); }
+  .facts li span { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  @media (max-width: 860px) { .fest { grid-template-columns: 1fr; } .fest__ph .b { right: 0; } .facts li { grid-template-columns: 1fr; gap: .1rem; } }
+
+  /* ---- 8 · бронь ---- */
+  .book { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+  .book form { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-4); }
+  .book label { display: flex; flex-direction: column; gap: .35rem; font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .book input, .book select { font: inherit; font-size: 1rem; padding: .7rem .8rem; border: 1px solid var(--v-hair-strong); border-radius: 4px; background: #fff; color: var(--v-ink); }
+  .book .wide { grid-column: 1 / -1; }
+  .book textarea { font: inherit; font-size: .95rem; padding: .7rem .8rem; border: 1px solid var(--v-hair-strong); border-radius: 4px; background: #fff; color: var(--v-ink); min-height: 6rem; resize: vertical; }
+  .book .actions { display: flex; flex-wrap: wrap; gap: var(--v-3); }
+  .book button.v-btn { cursor: pointer; border: 0; font: inherit; }
+  @media (max-width: 860px) { .book { grid-template-columns: 1fr; } .book form { grid-template-columns: 1fr; } }
+
+  /* ---- 9 · как найти ---- */
+  .road { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+  .road__ph { border-radius: var(--v-radius); overflow: hidden; aspect-ratio: 4 / 3; box-shadow: var(--v-e2); }
+  .road__ph img { width: 100%; height: 100%; object-fit: cover; }
+  .road .actions { display: flex; flex-wrap: wrap; gap: var(--v-3); margin-top: var(--v-6); }
+  @media (max-width: 860px) { .road { grid-template-columns: 1fr; } .road__ph { order: -1; } }
+
+  /* ---- 10 · финал ---- */
+  .final { position: relative; overflow: hidden; }
+  .close { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: var(--v-5); }
+  .close h2 { max-width: 16ch; }
+  .close p { max-width: 42ch; font-size: var(--v-t-lg); }
+  .close .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-5); margin-top: var(--v-3); }
+  .foot { position: relative; margin-top: var(--v-9); padding-top: var(--v-5); border-top: 1px solid var(--v-hair); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--v-3) var(--v-6); font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <div data-v-progress></div>
+  <div class="v-grain" aria-hidden="true"></div>
+
+  <header class="bar">
+    <a class="bar__brand" href="#top" aria-label="Уездный город – наверх">Уездный город</a>
+    <nav aria-label="Разделы">
+      <a href="#segodnya">Часы</a>
+      <a href="#kofe">Кофе и кухня</a>
+      <a href="#menu">Меню</a>
+      <a href="#otzyvy">Отзывы</a>
+      <a href="#bron">Бронь</a>
+      <a href="#doroga">Как найти</a>
+    </nav>
+    <a class="v-btn" href="#bron">Забронировать столик</a>
+  </header>
+
+  <main>
+
+    <!-- 1 · ПЕРВЫЙ ЭКРАН -->
+    <section id="top" data-v-act="pin" data-v-span="1.4" data-v-drift="#f5efe6" aria-label="Кофейня «Уездный город»">
+      <div data-v-stage>
+        <div class="v-layer hero__back" data-v-parallax="-0.5">
+          <picture>
+            <img src="assets/hero.jpg" alt="Фасад кофейни «Уездный город» в старинном деревянном доме с резными наличниками" width="1600" height="901" fetchpriority="high">
+          </picture>
+        </div>
+        <div class="hero__shade" aria-hidden="true"></div>
+        <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.85 0 0.12">
+          <h1 class="v-display v-display--xl" data-v-kinetic="lines">Кофейня в старинном уездном стиле</h1>
+          <p class="v-lede">Кофе, который хвалят гости, десерты и зал с антиквариатом на Красной улице в Великом Устюге.</p>
+          <div class="hero__cta">
+            <a class="v-btn" href="#bron">Забронировать столик</a>
+            <span class="hero__when"><b>+7 (81738) 2-40-25</b><br>каждый день, с 09:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · СЕЙЧАС: часы и совет -->
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#f3ece1" id="segodnya" aria-label="Часы работы">
+      <div class="v-wrap today">
+        <figure class="today__ph" data-v-reveal="up" data-v-reveal-at="0.08 0.4">
+          <img src="assets/kofe.jpg" alt="Кофе с молочной пенкой, вафельные трубочки и цветы на столе" width="1200" height="1600" loading="lazy" decoding="async">
+          <figcaption>Кофе и вафли. Фото с Яндекс Карт</figcaption>
+        </figure>
+        <div data-v-in data-v-stagger="80">
+          <p class="today__time" data-today-date>Сейчас</p>
+          <p class="today__note" data-status-text>Сегодня работаем по расписанию ниже.</p>
+          <div>
+            <p class="status" data-status><i aria-hidden="true"></i><span data-status-label>Загрузка</span></p>
+            <ul class="hours" aria-label="Часы работы">
+              <li data-d="1"><b>Пн</b>09–19</li>
+              <li data-d="2"><b>Вт</b>09–19</li>
+              <li data-d="3"><b>Ср</b>09–19</li>
+              <li data-d="4"><b>Чт</b>09–19</li>
+              <li data-d="5"><b>Пт</b>09–21</li>
+              <li data-d="6"><b>Сб</b>09–21</li>
+              <li data-d="0"><b>Вс</b>09–21</li>
+            </ul>
+          </div>
+          <div class="tip">
+            <p>«Приходите утром или в середине дня, а то к вечеру уже съедают всё самое вкусное.»</p>
+            <p class="who">Ксения, 12 января 2025</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · ЗА ЧЕМ СЮДА ЕДУТ -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#f5efe6" id="kofe" aria-label="За чем сюда едут">
+      <div class="v-wrap">
+        <div data-v-in data-v-stagger="70">
+          <h2 class="v-display v-display--md">За чем сюда едут</h2>
+          <p class="v-body soft" style="margin-top: var(--v-4); max-width: 60ch">По отзывам гостей, главное здесь – кофе, выпечка и атмосфера. Ниже – три вещи, о которых пишут чаще всего.</p>
+        </div>
+
+        <div class="dish" style="margin-top: var(--v-8)" data-v-in>
+          <div class="dish__ph"><img src="assets/espresso.jpg" alt="Эспрессо в красной чашке и стакан воды на столике" width="1200" height="1600" loading="lazy" decoding="async"></div>
+          <div>
+            <h3>Кофе</h3>
+            <p class="soft">Раф, латте, американо, капучино. Чашка капучино – от 80 до 120 ₽. Кофе можно взять с собой.</p>
+            <blockquote><p>«Если нужен настоящий ароматный кофе, раф или латте - смело заходите!»</p><p class="who">Александр Шихов, 6 июля 2024</p></blockquote>
+          </div>
+        </div>
+
+        <div class="dish dish--flip" data-v-in>
+          <div class="dish__ph"><img src="assets/deserty.jpg" alt="Тарелка с кусочками чизкейка разных вкусов" width="1600" height="1067" loading="lazy" decoding="async"></div>
+          <div>
+            <h3>Десерты и выпечка</h3>
+            <p class="soft">Чизкейки, медовик, шанежки с ягодами и с картофелем. Выбор меняется, поэтому утром его больше.</p>
+            <blockquote><p>«Шикарный выбор десертов.»</p><p class="who">Ксения, 12 июля 2025</p></blockquote>
+          </div>
+        </div>
+
+        <div class="dish" data-v-in>
+          <div class="dish__ph"><img src="assets/okno.jpg" alt="Уголок у окна с цветами и кружевными занавесками" width="1200" height="1600" loading="lazy" decoding="async"></div>
+          <div>
+            <h3>Русская кухня из местных продуктов</h3>
+            <p class="soft">Лосятина, борщ, пельмени и морсы. Гости отмечают, что кухня свежая и готовится без спешки.</p>
+            <blockquote><p>«Кухня замечательная, очень вкусно! Все свежее.»</p><p class="who">Полина, 29 июля 2025</p></blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · МЕНЮ СПИСКОМ -->
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#f3ece1" id="menu" aria-label="Меню">
+      <div class="v-wrap">
+        <div data-v-in>
+          <h2 class="v-display v-display--md">Что есть в меню</h2>
+          <p class="soft" style="margin-top: var(--v-3); max-width: 60ch">Список собран по отзывам гостей и карточке. Полное меню и актуальные цены уточняйте по телефону.</p>
+        </div>
+        <div class="menu-list__grid" data-v-in data-v-stagger="70">
+          <div class="page">
+            <h3>Кофе</h3>
+            <ul>
+              <li><div class="line"><span>Капучино</span><em>80–120 ₽</em></div></li>
+              <li><div class="line"><span>Раф</span><em>уточнить</em></div><p>Можно с лавандой или с другим сиропом.</p></li>
+              <li><div class="line"><span>Латте</span><em>уточнить</em></div></li>
+              <li><div class="line"><span>Американо</span><em>уточнить</em></div></li>
+              <li><div class="line"><span>Горячий шоколад</span><em>уточнить</em></div></li>
+            </ul>
+          </div>
+          <div class="page">
+            <h3>Десерты</h3>
+            <ul>
+              <li><div class="line"><span>Медовик</span><em>уточнить</em></div></li>
+              <li><div class="line"><span>«Молочная девочка»</span><em>уточнить</em></div></li>
+              <li><div class="line"><span>Чизкейки</span><em>уточнить</em></div><p>Выбор меняется, к вечеру его меньше.</p></li>
+              <li><div class="line"><span>Макаруны</span><em>уточнить</em></div></li>
+            </ul>
+          </div>
+          <div class="page">
+            <h3>Выпечка</h3>
+            <ul>
+              <li><div class="line"><span>Шанежки с ягодами</span><em>уточнить</em></div></li>
+              <li><div class="line"><span>Шанежки с картофелем</span><em>уточнить</em></div></li>
+            </ul>
+          </div>
+          <div class="page">
+            <h3>Кухня</h3>
+            <ul>
+              <li><div class="line"><span>Лосятина</span><em>уточнить</em></div><p>Блюдо из местных продуктов.</p></li>
+              <li><div class="line"><span>Борщ</span><em>уточнить</em></div></li>
+              <li><div class="line"><span>Пельмени</span><em>уточнить</em></div></li>
+              <li><div class="line"><span>Морсы</span><em>уточнить</em></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · ОТЗЫВЫ -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#f5efe6" id="otzyvy" aria-label="Отзывы гостей">
+      <div class="v-wrap">
+        <div class="rev__head" data-v-in data-v-stagger="70">
+          <h2 class="v-display v-display--lg">Что пишут гости</h2>
+          <div class="rating">
+            <b>5,0</b>
+            <div><div class="stars" aria-hidden="true">★★★★★</div><span class="soft">на Яндекс Картах: 248 оценок, 137 отзывов</span></div>
+          </div>
+        </div>
+        <div data-v-in>
+          <p class="rev__big">«Вообще сам дизайн - это классная изюминка заведения. Фотографироваться на хочется за каждым столиком.»</p>
+          <p class="who">Медведева Е., 3 сентября 2025</p>
+        </div>
+        <ul class="rev__list" data-v-in data-v-stagger="80">
+          <li><p>«Замечательная кофейня, всё очень понравилось: ароматный превосходный кофе, вкусные десерты, оригинальный интерьер, приемлемые цены.»</p><p class="who">Вадим, 17 июня 2024</p></li>
+          <li><p>«Очень адекватные цены, особенно если учитывать качество!»</p><p class="who">Ксения, 12 июля 2025</p></li>
+          <li><p>«Плюсы этой кофейни - серьезный подход к качеству кофе и правильной его подаче.»</p><p class="who">Александр Шихов, 6 июля 2024</p></li>
+          <li><p>«Чудесное место. Атмосферное и уютное. Кофе и шанежки вкусные. Очень рекомендую.»</p><p class="who">Анна С., 2 февраля 2024</p></li>
+        </ul>
+        <p class="rev__more"><a class="link" href="https://yandex.ru/maps/org/uyezdny_gorod/203152475838/reviews/" target="_blank" rel="noopener">Читать все отзывы на Яндекс Картах</a></p>
+      </div>
+    </section>
+
+    <!-- 6 · ГАЛЕРЕЯ С КАРТОЧКИ -->
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#f3ece1" id="galereya" aria-label="Фото кофейни">
+      <div class="v-wrap">
+        <div data-v-in>
+          <h2 class="v-display v-display--md">Внутри и на столах</h2>
+          <p class="soft" style="margin-top: var(--v-3); max-width: 60ch">Фото гостей с Яндекс Карт. Нажмите на фото, чтобы открыть его крупно.</p>
+        </div>
+        <div class="gallery__grid" data-v-in data-v-stagger="60">
+          <button type="button" class="gal gal--wide" data-full="assets/fasad.jpg"><img src="assets/fasad.jpg" alt="Фасад кофейни в старинном деревянном доме" width="1600" height="901" loading="lazy" decoding="async"></button>
+          <button type="button" class="gal gal--tall" data-full="assets/zal.jpg"><img src="assets/zal.jpg" alt="Зал кофейни с деревянными столами и стульями" width="1200" height="1600" loading="lazy" decoding="async"></button>
+          <button type="button" class="gal gal--tall" data-full="assets/divany.jpg"><img src="assets/divany.jpg" alt="Уголок с диваном и старинным столом, на стене картина с видом города" width="1200" height="1600" loading="lazy" decoding="async"></button>
+          <button type="button" class="gal gal--wide" data-full="assets/kofe.jpg"><img src="assets/kofe.jpg" alt="Кофе и вафли на столе" width="1200" height="1600" loading="lazy" decoding="async"></button>
+          <button type="button" class="gal gal--tall" data-full="assets/espresso.jpg"><img src="assets/espresso.jpg" alt="Эспрессо в красной чашке" width="1200" height="1600" loading="lazy" decoding="async"></button>
+          <button type="button" class="gal gal--tall" data-full="assets/okno.jpg"><img src="assets/okno.jpg" alt="Окно с цветами и кружевными занавесками" width="1200" height="1600" loading="lazy" decoding="async"></button>
+          <button type="button" class="gal gal--wide" data-full="assets/deserty.jpg"><img src="assets/deserty.jpg" alt="Тарелка с чизкейками" width="1600" height="1067" loading="lazy" decoding="async"></button>
+        </div>
+        <dialog class="lb" data-lb aria-label="Фото">
+          <img alt="" data-lb-img>
+          <button type="button" class="lb__close" data-lb-close aria-label="Закрыть">Закрыть</button>
+        </dialog>
+      </div>
+    </section>
+
+    <!-- 7 · ПРАЗДНИКИ И КОМПАНИИ -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#f5efe6" id="prazdniki" aria-label="Праздники и компании">
+      <div class="v-wrap fest">
+        <div class="fest__ph">
+          <div class="a"><img src="assets/zal.jpg" alt="Зал кофейни с деревянными столами" width="1200" height="1600" loading="lazy" decoding="async" data-v-parallax="-0.3"></div>
+          <div class="b" data-v-reveal="left" data-v-reveal-at="0.2 0.5"><img src="assets/okno.jpg" alt="Уголок у окна с цветами" width="1200" height="1600" loading="lazy" decoding="async"></div>
+        </div>
+        <div data-v-in data-v-stagger="70">
+          <h2 class="v-display v-display--md">Встречи, праздники и компании</h2>
+          <p class="v-body" style="margin-top: var(--v-5)">Зал небольшой и уютный. Столы стоят по одному и по двое, поэтому большую компанию лучше заранее предупредить по телефону, чтобы подобрать место.</p>
+          <ul class="facts">
+            <li><span>Зал</span><b>небольшой, уютный, с антиквариатом</b></li>
+            <li><span>Большая компания</span><b>уточнить по телефону заранее</b></li>
+            <li><span>Кофе с собой</span><b>можно</b></li>
+          </ul>
+          <p style="margin-top: var(--v-6)"><a class="link" href="tel:+78173824025">Позвонить и обсудить: +7 (81738) 2-40-25</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 · БРОНЬ СТОЛИКА -->
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#f3ece1" id="bron" aria-label="Забронировать столик">
+      <div class="v-wrap book">
+        <div data-v-in data-v-stagger="70">
+          <h2 class="v-display v-display--md">Забронировать столик</h2>
+          <p class="v-body soft" style="margin-top: var(--v-4)">Выберите дату, время и число гостей. Текст сообщения соберётся сам: его можно скопировать и отправить нам во ВКонтакте или позвонить.</p>
+          <div class="actions" style="margin-top: var(--v-6)">
+            <a class="v-btn" href="tel:+78173824025">Позвонить</a>
+            <a class="v-btn v-btn--ghost" href="https://vk.ru/coffevu" target="_blank" rel="noopener">Написать во ВКонтакте</a>
+          </div>
+        </div>
+        <div data-v-in data-v-stagger="70">
+          <form data-book onsubmit="return false">
+            <label>Дата<input type="date" name="date" data-book-date required></label>
+            <label>Время<select name="time" data-book-time>
+              <option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option>
+            </select></label>
+            <label class="wide">Число гостей<select name="guests" data-book-guests>
+              <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+            </select></label>
+            <label class="wide">Сообщение<textarea data-book-text readonly></textarea></label>
+            <div class="wide actions">
+              <button type="button" class="v-btn v-btn--ghost" data-book-copy>Скопировать сообщение</button>
+              <a class="v-btn" href="tel:+78173824025">Позвонить</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 · КАК НАЙТИ -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#f5efe6" id="doroga" aria-label="Как найти">
+      <div class="v-wrap road">
+        <div class="road__ph"><img src="assets/fasad.jpg" alt="Фасад кофейни «Уездный город» с деревянными наличниками" width="1600" height="901" loading="lazy" decoding="async" data-v-parallax="-0.4"></div>
+        <div data-v-in data-v-stagger="70">
+          <h2 class="v-display v-display--md">Как нас найти</h2>
+          <p class="v-body" style="margin-top: var(--v-5)">Гости пишут, что кофейню сложно найти с первого раза. Поэтому ниже – точный адрес и ссылка на карту: кофейня находится на Красной улице, 112Б.</p>
+          <ul class="facts">
+            <li><span>Адрес</span><b>Великий Устюг, Красная улица, 112Б</b></li>
+            <li><span>Часы</span><b>пн–чт 09:00–19:00, пт–вс 09:00–21:00</b></li>
+            <li><span>Телефон</span><b><a class="link" href="tel:+78173824025">+7 (81738) 2-40-25</a></b></li>
+            <li><span>ВКонтакте</span><b><a class="link" href="https://vk.ru/coffevu" target="_blank" rel="noopener">vk.ru/coffevu</a></b></li>
+          </ul>
+          <div class="actions">
+            <a class="v-btn v-btn--ghost" href="https://yandex.ru/maps/org/uyezdny_gorod/203152475838/" target="_blank" rel="noopener">Открыть на Яндекс Картах</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 · ФИНАЛ -->
+    <section class="v-section final" data-v-act="flow" data-v-drift="#f3ece1" aria-label="Загляните на кофе">
+      <div class="v-wrap">
+        <div class="close" data-v-in data-v-stagger="90">
+          <h2 class="v-display v-display--lg">Загляните на кофе</h2>
+          <p class="soft">Позвоните или напишите во ВКонтакте, подскажем, как лучше прийти и есть ли свободный столик.</p>
+          <div class="actions">
+            <a class="v-btn" href="#bron" data-v-magnet="0.2" data-v-rise="0">Забронировать столик</a>
+            <span class="hero__when"><b>+7 (81738) 2-40-25</b><br>каждый день, с 09:00</span>
+          </div>
+        </div>
+        <footer class="foot">
+          <span>Кофейня «Уездный город», Великий Устюг, Красная улица, 112Б.</span>
+          <span>Тексты и фото собраны по карточке на Яндекс Картах. Цены и меню уточняйте у владельца.</span>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+(function () {
+  "use strict";
+  // ---- часы работы и «сейчас открыто» (Великий Устюг, московское время) ----
+  var TZ = 3;
+  var OPEN = 9 * 60;
+  var CLOSE = [21, 19, 19, 19, 19, 21, 21]; // вс..сб, часы закрытия
+  var DAYS = ["воскресенье", "понедельник", "вторник", "среда", "четверг", "пятница", "суббота"];
+  var MONTHS = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];
+  var $ = function (s) { return document.querySelector(s); };
+
+  try {
+    var now = new Date(Date.now() + TZ * 36e5);
+    var wd = now.getUTCDay(), d = now.getUTCDate(), mo = now.getUTCMonth();
+    var cur = now.getUTCHours() * 60 + now.getUTCMinutes();
+    var close = CLOSE[wd] * 60;
+    var isOpen = cur >= OPEN && cur < close;
+    $("[data-today-date]").textContent = "Сегодня, " + d + " " + MONTHS[mo] + ", " + DAYS[wd];
+    var li = document.querySelector('[data-d="' + wd + '"]'); if (li) li.classList.add("is-today");
+    var st = $("[data-status]");
+    st.classList.toggle("is-closed", !isOpen);
+    $("[data-status-label]").textContent = isOpen ? "Сейчас открыто, до " + CLOSE[wd] + ":00"
+      : cur < OPEN ? "Сейчас закрыто, откроемся сегодня в 09:00" : "Сейчас закрыто, откроемся завтра в 09:00";
+  } catch (e) { /* блок остаётся с текстом по умолчанию */ }
+
+  // ---- лайтбокс галереи ----
+  var lb = $("[data-lb]"), lbImg = $("[data-lb-img]");
+  if (lb && lb.showModal) {
+    document.querySelectorAll("[data-full]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var img = b.querySelector("img");
+        lbImg.src = b.getAttribute("data-full"); lbImg.alt = img ? img.alt : "";
+        lb.showModal();
+      });
+    });
+    $("[data-lb-close]").addEventListener("click", function () { lb.close(); });
+    lb.addEventListener("click", function (e) { if (e.target === lb) lb.close(); });
+  }
+
+  // ---- сообщение для брони: собирается из полей формы ----
+  var fDate = $("[data-book-date]"), fTime = $("[data-book-time]"), fGuests = $("[data-book-guests]"), fText = $("[data-book-text]");
+  var buildText = function () {
+    var when = fDate.value ? fDate.value.split("-").reverse().join(".") : "дата уточняется";
+    fText.value = "Здравствуйте! Хочу забронировать столик: " + when + ", в " + fTime.value + ", гостей: " + fGuests.value + ". Подскажите, пожалуйста, есть ли свободные места.";
+  };
+  [fDate, fTime, fGuests].forEach(function (f) { f.addEventListener("change", buildText); });
+  buildText();
+  var copyBtn = $("[data-book-copy]");
+  copyBtn.addEventListener("click", function () {
+    try {
+      navigator.clipboard.writeText(fText.value).then(function () { copyBtn.textContent = "Скопировано"; });
+    } catch (e) { fText.select(); }
+  });
+
+  var hdr = document.querySelector(".bar");
+  var onScroll = function () { hdr.classList.toggle("is-scrolled", scrollY > 40); };
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  Vibe.mount(document.querySelector(".v-page"));
+})();
+</script>
+</body>
+</html>
